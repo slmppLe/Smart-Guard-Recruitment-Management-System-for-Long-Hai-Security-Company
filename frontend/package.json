@@ -1,0 +1,19 @@
+{
+  "name": "smart-guard-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.10.0",
+    "@supabase/supabase-js": "^2.101.1",
+    "bcryptjs": "^2.4.3",
+    "next": "^16.5.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
